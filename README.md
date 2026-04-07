@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Anjani</h1>
 
 <p align="center">
-  <b>Software Developer · Computer Vision · Systems Programming</b><br/>
+  <b>Software Developer · Computer Vision · Systems Programming · Backend Development</b><br/>
   Building real-world pipelines at the intersection of media processing and machine intelligence.
 </p>
 
@@ -9,12 +9,12 @@
 
 ### About
 
-I'm a developer focused on building practical, low-level software systems.
+I'm a developer focused on building practical, low-level software systems and backend services.
 I work primarily in **C++** and **Python**, with hands-on experience in
 multimedia pipelines using **GStreamer** and computer vision workflows using **OpenCV**.
 
 I enjoy breaking down complex engineering problems into clean, maintainable systems —
-from reading raw video streams to organizing structured outputs from detection models.
+from reading raw video streams to designing structured REST APIs.
 
 ---
 
@@ -28,13 +28,21 @@ from reading raw video streams to organizing structured outputs from detection m
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-**Tools & Frameworks**
+**Computer Vision & Systems**
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![GStreamer](https://img.shields.io/badge/GStreamer-FF6600?style=flat&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**Backend Development**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat&logoColor=white)
 
 ---
 
@@ -57,7 +65,8 @@ from reading raw video streams to organizing structured outputs from detection m
 
 - Deepening knowledge in **Computer Vision** and **real-time video processing**
 - Learning **OpenCV DNN module** for neural network-based detection
-- Open to collaborate on systems programming or CV-based projects
+- Exploring **backend system design** and scalable API architecture
+- Open to collaborate on systems programming, CV, or backend projects
 
 ---
 
@@ -71,5 +80,5 @@ from reading raw video streams to organizing structured outputs from detection m
 ---
 
 <p align="center">
-  <i>Open to internships and entry-level roles in software development, computer vision, or systems engineering.</i>
+  <i>Open to internships and entry-level roles in software development, computer vision, or backend engineering.</i>
 </p>
